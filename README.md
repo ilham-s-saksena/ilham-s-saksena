@@ -13,14 +13,14 @@ I'm a passionate Backend Developer with a focus on creating efficient and scalab
 
 
 
-<h2 align="center"> Github Stats </h2>
+<!-- <h2 align="center"> Github Stats </h2>
 <p align="center">
 <a href="https://github.com/marselhr">
   <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=ilham-s-saksena&show_icons=true&theme=algolia&include_all_commits=true&count_private=true"/>
   <img height="180em"  src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=ilham-s-saksena&layout=compact&langs_count=8&theme=algolia"/>
  
 </a>
-</p>
+</p> -->
 
 
 <h2 align="center">My Contributions</h2>
